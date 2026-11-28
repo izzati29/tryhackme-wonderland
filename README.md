@@ -101,7 +101,8 @@ Flag	Status
 user.txt	Not located
 root.txt	Not obtained
 
-Lessons / Notes
+Lessons 
+
 Directory enumeration + following thematic clues (page titles, hidden HTML elements) was key to finding credentials.
 sudo -l is essential after any foothold — it revealed the path to the next user.
 Python module hijacking works when a script run via sudo imports a module resolvable from a writable directory.
